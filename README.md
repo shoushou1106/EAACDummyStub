@@ -48,6 +48,7 @@ Arguments starting with `--EAACDummyStub` (case-insensitive) are handled by the 
 | ----------------------- | ------------------------------------------------------------------------------- |
 | `--EAACDummyStub-Wait`  | Stay alive until the game exits, then exit with the game's exit code.           |
 | `--EAACDummyStub-Pause` | Wait for a key press before the stub closes, so the console output can be read. |
+| `--EAACDummyStub-Log`   | Append console output to `EAACDummyStub.log` next to the stub.                  |
 
 The stub always waits for a key press on errors.
 
