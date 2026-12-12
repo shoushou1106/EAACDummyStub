@@ -96,7 +96,7 @@ Feel free to test more games in your own environment and contributes! EAAC have 
 
 ## Building
 
-Install .NET 10 SDK and run `dotnet publish`.
+Install .NET 11 SDK and run `dotnet publish`.
 
 ## Contributions
 
